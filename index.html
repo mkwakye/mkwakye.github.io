@@ -1,174 +1,247 @@
 <!DOCTYPE html>
-<html lang = "en">
+<html lang="en">
     <head>
-        <meta charset = "UTF-8"/>
+        <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Home - CSSF, Inc</title>
+        <title>Home - CSSF, Inc.</title>
+        <meta name="description" content="Scholarships for students of Caribbean heritage in Maryland, Virginia and the District of Columbia.">
+        <meta name="theme-color" content="#C8102E">
+        <link rel="icon" href="./assets/img/CSSF logo.jpg">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet"> 
-        <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
-        <link rel="stylesheet" href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css" rel="stylesheet">
-        <link rel="stylesheet" type ="text/css" href="./assets/css/styles.css"/>
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./assets/css/styles.css">
     </head>
     <body>
-        <div class = "banner">
-            <div class = "navbar">
-                <img src = "./assets/img/CSSF logo.jpg" class = "logo">
-                <ul>
-                    <li><a class = "active" href = "#">Home</a></li>
-                    <li><a href = "about.html">About</a></li>
-                    <li><a href = "scholarships.html">Scholarships</a></li>
-                    <li><a href = "applications.html">Applications</a></li>
-                    <li><a href = "awardees.html">Recent Awardees</a></li>
-                </ul>
-                <div id="menu-icon" onclick="toggleMobileMenu(this)">
-                    <div class="bar1"></div>
-                    <div class="bar2"></div>
-                    <div class="bar3"></div>
-                    <ul class="mobile-menu">
-                        <li><a class = "active" href = "index.html">Home</a></li>
-                        <li><a href = "about.html">About</a></li>
-                        <li><a href = "scholarships.html">Scholarships</a></li>
-                        <li><a href = "applications.html">Applications</a></li>
-                        <li><a href = "awardees.html">Recent Awardees</a></li>
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <header class="site-header" data-header>
+            <div class="container header-inner">
+                <a class="brand" href="index.html">
+                    <img src="./assets/img/CSSF logo.jpg" alt="" width="48" height="48">
+                    <span>
+                        <span class="brand-name">CSSF, Inc.</span>
+                        <span class="brand-sub">Caribbean Students Scholarship Fund</span>
+                    </span>
+                </a>
+                <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+                    <span class="nav-toggle-bars" aria-hidden="true"></span>
+                    <span class="sr-only">Open menu</span>
+                </button>
+                <nav class="site-nav" id="site-nav" aria-label="Main" data-nav>
+                    <ul>
+                        <li><a href="index.html" aria-current="page">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="scholarships.html">Scholarships</a></li>
+                        <li><a href="applications.html">Applications</a></li>
+                        <li><a href="awardees.html">Recent Awardees</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
                     </ul>
-                </div>
+                </nav>
             </div>
-        </div>
-        <div class = "title relative flex items-center justify-center">
-            CARIBBEAN STUDENTS SCHOLARSHIP FUND, INC
-        </div>
-        <div class="carousel"
-            data-flickity='{ "imagesLoaded": true, "percentPosition": false, 
-            "wrapAround": true, "autoPlay": 6000 }'>
-            <img src="./assets/img/2023 AWARD BANQUET FLYER.jpg" alt="first"/>
-            <img src="./assets/img/IMG-2948.jpg" alt="second"/>
-            <img src="./assets/img/IMG-2932.jpg" alt="third"/>
-            <img src="./assets/img/IMG-2953.jpg" alt="fourth"/>
-            <img src="./assets/img/IMG-2952.jpg" alt="fifth"/>
-            <img src="./assets/img/IMG-2945.jpg" alt="sixth"/>
-            <img src="./assets/img/IMG-2934.jpg" alt="seventh"/>
-        </div>
-        <div class = "header relative flex items-center justify-center">
-            OFFERING SCHOLARSHIPS TO PROMISING HIGH SCHOOL GRADUATES AND/OR RETURNING UNDERGRADUATE STUDENTS OF CARIBBEAN HERITAGE
-        </div>
-        <div class="min-h-fit bg-red-600 py-6 flex flex-col justify-center sm:py-12">
-            <div class="grid sm:grid-cols-2 gap-4">
-                <div class="border-b sm:border-b-0 sm:border-r p-12 relative">
-                <h1 class="font-bold text-blue-200 ">OUR MISSION</h1>
-                <p class=" font-bold text-white pt-4 pb-4">
-                    The Caribbean Students Scholarship Fund, Inc. (CSSF, Inc.) is designed to establish and maintain a fellowship 
-                    rooted in traditional and historical Caribbean principles of using one's skills in service to the community.
-                    Students interested in obtaining a scholarship must be of Caribbean descent and reside in the Washington 
-                    metropolitan area (Maryland, Virginia and the District of Columbia).
-                </p>
-                <button class="button bg-yellow-400 text-black font-bold py-2 px-4"><a href="about.html">LEARN MORE</a></button>
-                </div>
-                <div class="p-12 relative">
-                <h1 class="font-bold text-blue-200 ">TO CONTACT US</h1>
-                <p class=" font-bold text-white pt-4 pb-4">
-                    Caribbean Students Scholarship Fund, Inc.<br>
-                    E-mail: caribbeanstudentscholarships@gmail.com
-                </p>
-                <button class="button bg-yellow-400 text-black font-bold py-2 px-4"><a href="mailto:caribbeanstudentsscholarships@gmail.com">EMAIL US</a></button>
-                </div>
-            </div>
-        </div>
-        <section>
-            <div class = "title relative flex items-center justify-center">
-                NEWS
-            </div>
-            <div id="main">
-                <div class="inner">
-                    <div class="thumbnails">
-                        <div class="box">
-                            <a href="./assets/files/CSSF 2025 Program.pdf" class="image fit"><img src="./assets/img/ArticleDefaultThumbnail.jpg" alt=""/></a>
-                            <div class="inner">
-                                <h3 class = "font-bold">CSSF Program (2025)</h3>
-                                <p>Caribbean Students' Scholarship Fund 22nd Annual Awards & Community Service Banquet Program from June 1st, 2025.</p>
-                                <a href="./assets/files/CSSF 2025 Program.pdf" class="button style3 fit">Event Program</a>
-                            </div>
-                        </div>
-                        <div class="box">
-                            <a href="./assets/img/2024 AWARD BANQUET FLYER.jpg" class="image fit"><img src="./assets/img/2024 AWARD BANQUET FLYER.jpg" alt=""/></a>
-                            <div class="inner">
-                                <h3 class = "font-bold">CSSF Banquet (2024)</h3>
-                                <p>We are pleased to inform you that on <b>Sunday, June 2nd</b>, the Trinidad and Tobago Working Women's Committee will host the 
-                                    21st Annual Caribbean Students' Scholarship and Community Service Awards presentation from <b>3:00 PM - 7:00 PM</b></p>
-                                <br>
-                                <p><b>To learn more about the event, advertising and ways to support us, view the letter below.</b></p>
-                                <a href="./assets/files/2024 CSSF Banquet Advertisement Request Letter.pdf" class="button style3 fit">Advertisement Request Letter</a>
-                            </div>
-                        </div>
-                        <div class="box">
-                            <a href="./assets/img/2023 AWARD BANQUET FLYER.jpg" class="image fit"><img src="./assets/img/2023 AWARD BANQUET FLYER.jpg" alt=""/></a>
-                            <div class="inner">
-                                <h3 class = "font-bold">CSSF Banquet (2023)</h3>
-                                <p>This event occured on Saturday, May 6th 2023, hosted by the Trinidad and Tobago Working Women's Committee for the 
-                                    20th Annual Caribbean Students' Scholarship and Community Service Awards presentation</p>
-                                <br>
-                                <!--<a href="./assets/files/2023 CSSF Banquet Advertisement Request Letter.pdf" class="button style3 fit">Advertisement Request Letter</a>-->
-                            </div>
-                        </div>
-                        <div class="box">
-                            <div class="image fit">
-                                <iframe src="https://www.youtube.com/embed/3qnVK5QHx5U" title="Caribbean Students' Scholarship Fund Awards Banquet 2017" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                            </div>
-                            <div class="inner">
-                                <h3 class = "font-bold">Caribbean Students' Scholarship Fund Awards Banquet (2017)</h3>
-                                <p>The Caribbean Students Scholarship Fund, Inc. (CSSF, Inc.) is 
-                                   designed to establish and maintain a fellowship rooted in traditional and historical Caribbean principles of using one's skills in service to the community.</p>
-                            </div>
-                        </div>
-                        <div class="box">
-                            <div class="image fit">
-                                <iframe src="https://www.youtube.com/embed/Deca1WvmmgU" title="Caribbean American Helping the Caribbean" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                            </div>
-                            <div class="inner">
-                                <h3 class = "font-bold">Caribbean American Helping the Caribbean (2017)</h3>
-                                <p>Many US-Based Organizations have devoted their energy to passionately advocating for the improvement of hungry, needy and politically 
-                                    under-represented members of our global family.</p>
-                            </div>
-                        </div>
-                        <div class="box">
-                            <a href="http://www.wiamma.org/" class="image fit"><img src="./assets/img/WIAMMA.jpg" alt="" /></a>
-                            <div class="inner">
-                                <h3 class = "font-bold">West Indian American Military Member Association (WIAMMA)</h3>
-                                <p>The purpose of WIAMMA is to promote awareness about the cultures and histories of West-Indian people; educate the 
-                                    general public about contributions West Indian-Americans continue to make to the United States Military.</p>
-                                <a href="http://www.wiamma.org/" class="button style2 fit">Visit Website</a>
-                            </div>
-                        </div>
-                        <div class="box">
-                            <a href="./assets/files/CSSF 2014 Program.pdf" class="image fit"><img src="./assets/img/ArticleDefaultThumbnail.jpg" alt=""/></a>
-                            <div class="inner">
-                                <h3 class = "font-bold">CSSF Program (2014)</h3>
-                                <p>Caribbean Students' Scholarship Fund 11th Annual Awards Banquet Program from May 3rd, 2014.</p>
-                                <a href="./assets/files/CSSF 2014 Program.pdf" class="button style3 fit">Event Program</a>
-                            </div>
+        </header>
+        <main id="main">
+
+            <section class="hero">
+                <div class="container hero-copy-wrap">
+                    <div class="hero-copy">
+                        <h1>Caribbean Students Scholarship Fund</h1>
+                        <p class="lede">Offering scholarships to promising high school graduates and returning undergraduate students of Caribbean heritage in Maryland, Virginia and the District of Columbia.</p>
+                        <div class="actions">
+                            <a class="btn btn-gold" href="applications.html">Apply for a scholarship</a>
+                            <a class="btn btn-outline-light" href="about.html">Learn about CSSF</a>
                         </div>
                     </div>
                 </div>
-            </div>
-        </section>
-        <footer id="footer">
-            <div class="inner">
-                <p class="copyright" style="text-align:center;text-align:center">
-                    <a href="./index.html"><span style="text-decoration:underline">Home</span></a>
-                    <span style="language:en-US"> | </span>
-                    <a href="./about.html"><span style="text-decoration:underline">About CSSF, Inc</span></a>
-                    <span style="language:en-US"> | </span>
-                    <a href="./scholarships.html"><span style="text-decoration:underline">Scholarships</span></a>
-                    <span style="language:en-US"> | </span>
-                    <a href="./applications.html"><span style="text-decoration:underline">Applications</span></a>
-                    <span style="language:en-US"> | </span>
-                    <a href="./awardees.html"><span style="text-decoration:underline">Awardees</span></a>
-                </p>
-                <p class="copyright">© 2022 Caribbean Students Scholarship Fund, Inc.</p>
+                <div class="hero-carousel" data-carousel role="region" aria-roledescription="carousel" aria-label="Photos from CSSF events">
+                    <div class="carousel-frame">
+                        <div class="carousel-viewport">
+                            <div class="carousel-track" data-carousel-track>
+                                <div class="carousel-slide is-contain" role="group" aria-roledescription="slide" aria-label="1 of 7"><img class="slide-backdrop" src="./assets/img/2023 AWARD BANQUET FLYER.jpg" alt=""><img class="slide-img" src="./assets/img/2023 AWARD BANQUET FLYER.jpg" alt="Flyer for the 2023 CSSF Awards Banquet"></div>
+                                <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="2 of 7"><img class="slide-img" src="./assets/img/IMG-2948.jpg" alt="CSSF event photo"></div>
+                                <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="3 of 7"><img class="slide-img" src="./assets/img/IMG-2932.jpg" alt="CSSF event photo"></div>
+                                <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="4 of 7"><img class="slide-img" src="./assets/img/IMG-2953.jpg" alt="CSSF event photo"></div>
+                                <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="5 of 7"><img class="slide-img" src="./assets/img/IMG-2952.jpg" alt="CSSF event photo"></div>
+                                <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="6 of 7"><img class="slide-img" src="./assets/img/IMG-2945.jpg" alt="CSSF event photo"></div>
+                                <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="7 of 7"><img class="slide-img" src="./assets/img/IMG-2934.jpg" alt="CSSF event photo"></div>
+                            </div>
+                        </div>
+                        <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous photo" data-carousel-prev>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+                        </button>
+                        <button class="carousel-arrow carousel-next" type="button" aria-label="Next photo" data-carousel-next>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                        <a class="carousel-more" href="gallery.html" aria-label="More photos in the gallery">More</a>
+                        <div class="carousel-dots" data-carousel-dots></div>
+                    </div>
+                </div>
+                <div class="flag-band" aria-hidden="true"></div>
+            </section>
+
+            <section class="section">
+                <div class="container split">
+                    <div>
+                        <h2>Our mission</h2>
+                        <p class="mission">The Caribbean Students Scholarship Fund, Inc. (CSSF, Inc.) is designed to establish and maintain a fellowship rooted in traditional and historical Caribbean principles of using one&rsquo;s skills in service to the community.</p>
+                        <p>Students interested in obtaining a scholarship must be of Caribbean descent and reside in the Washington metropolitan area (Maryland, Virginia and the District of Columbia).</p>
+                        <p><a class="text-link" href="about.html">Read more about CSSF</a></p>
+                    </div>
+                    <aside class="contact-card" aria-labelledby="contact-heading">
+                        <h2 id="contact-heading">Contact us</h2>
+                        <dl class="contact-list">
+                            <dt>Email</dt>
+                            <dd><a href="mailto:cssfinc1@cssfinc.org">cssfinc1@cssfinc.org</a></dd>
+                            <dt>Phone</dt>
+                            <dd><a href="tel:+13018798449">301-879-8449</a></dd>
+                            <dt>Mail</dt>
+                            <dd>2125 Countryside Drive<br>Silver Spring, MD 20905</dd>
+                        </dl>
+                        <a class="btn btn-ink" href="mailto:cssfinc1@cssfinc.org">Email us</a>
+                    </aside>
+                </div>
+            </section>
+
+            <section class="section section-sea" aria-labelledby="news-heading">
+                <div class="container">
+                    <div class="section-head">
+                        <h2 id="news-heading">News and events</h2>
+                        <p>Banquet programs, announcements and videos from the CSSF community.</p>
+                    </div>
+
+                    <article class="news-feature">
+                        <p class="news-feature-mark" aria-hidden="true">22<span>nd</span></p>
+                        <div>
+                            <p class="news-date">Latest &ndash; June 1, 2025</p>
+                            <h3>22nd Annual Awards &amp; Community Service Banquet</h3>
+                            <p>The Caribbean Students&rsquo; Scholarship Fund 22nd Annual Awards &amp; Community Service Banquet Program from June 1st, 2025.</p>
+                            <div class="actions">
+                                <a class="btn btn-gold" href="./assets/files/CSSF 2025 Program.pdf" data-title="CSSF Program (2025)">View the program</a>
+                                <a class="btn btn-outline-light" href="awardees.html">Meet the 2025 recipients</a>
+                            </div>
+                        </div>
+                        <div class="flag-band" aria-hidden="true"></div>
+                    </article>
+
+                    <h3 class="news-subhead">Past banquets</h3>
+                    <ol class="timeline">
+                        <li class="timeline-item">
+                            <p class="timeline-year">2024</p>
+                            <div class="timeline-body">
+                                <p class="timeline-edition">21st annual &ndash; Sunday, June 2, 3:00 PM &ndash; 7:00 PM</p>
+                                <h4>Caribbean Students&rsquo; Scholarship and Community Service Awards</h4>
+                                <p>The Trinidad and Tobago Working Women&rsquo;s Committee hosted the 21st Annual Caribbean Students&rsquo; Scholarship and Community Service Awards presentation on <strong>Sunday, June 2nd</strong> from <strong>3:00 PM &ndash; 7:00 PM</strong>. To learn more about the event, advertising and ways to support us, view the letter.</p>
+                                <div class="file-links">
+                                    <a class="file-link" href="./assets/files/2024 CSSF Banquet Advertisement Request Letter.pdf" data-title="Advertisement request letter"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.5H5.5a1.5 1.5 0 0 0-1.5 1.5v12a1.5 1.5 0 0 0 1.5 1.5h9a1.5 1.5 0 0 0 1.5-1.5V7z"/><path d="M11.5 2.5V7H16"/></svg>Advertisement request letter<span class="file-kind">PDF</span></a>
+                                    <a class="file-link" href="./assets/img/2024 AWARD BANQUET FLYER.jpg" data-title="2024 banquet flyer"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="1.5"/><circle cx="7" cy="8" r="1.5"/><path d="M17.5 13l-4-4-8 7.5"/></svg>2024 banquet flyer<span class="file-kind">Image</span></a>
+                                </div>
+                            </div>
+                            <a class="timeline-media" href="./assets/img/2024 AWARD BANQUET FLYER.jpg" data-title="2024 banquet flyer" tabindex="-1" aria-hidden="true">
+                                <img src="./assets/img/2024 AWARD BANQUET FLYER.jpg" alt="" loading="lazy">
+                            </a>
+                        </li>
+                        <li class="timeline-item">
+                            <p class="timeline-year">2023</p>
+                            <div class="timeline-body">
+                                <p class="timeline-edition">20th annual &ndash; Saturday, May 6</p>
+                                <h4>Caribbean Students&rsquo; Scholarship and Community Service Awards</h4>
+                                <p>This event occurred on Saturday, May 6th 2023, hosted by the Trinidad and Tobago Working Women&rsquo;s Committee for the 20th Annual Caribbean Students&rsquo; Scholarship and Community Service Awards presentation.</p>
+                                <div class="file-links">
+                                    <a class="file-link" href="./assets/img/2023 AWARD BANQUET FLYER.jpg" data-title="2023 banquet flyer"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="1.5"/><circle cx="7" cy="8" r="1.5"/><path d="M17.5 13l-4-4-8 7.5"/></svg>2023 banquet flyer<span class="file-kind">Image</span></a>
+                                    <a class="file-link" href="gallery.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="1.5"/><circle cx="7" cy="8" r="1.5"/><path d="M17.5 13l-4-4-8 7.5"/></svg>Photo gallery</a>
+                                </div>
+                            </div>
+                            <a class="timeline-media" href="./assets/img/2023 AWARD BANQUET FLYER.jpg" data-title="2023 banquet flyer" tabindex="-1" aria-hidden="true">
+                                <img src="./assets/img/2023 AWARD BANQUET FLYER.jpg" alt="" loading="lazy">
+                            </a>
+                        </li>
+                        <li class="timeline-item">
+                            <p class="timeline-year">2014</p>
+                            <div class="timeline-body">
+                                <p class="timeline-edition">11th annual &ndash; May 3</p>
+                                <h4>Caribbean Students&rsquo; Scholarship Fund Awards Banquet</h4>
+                                <p>Caribbean Students&rsquo; Scholarship Fund 11th Annual Awards Banquet Program from May 3rd, 2014.</p>
+                                <div class="file-links">
+                                    <a class="file-link" href="./assets/files/CSSF 2014 Program.pdf" data-title="2014 event program"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.5H5.5a1.5 1.5 0 0 0-1.5 1.5v12a1.5 1.5 0 0 0 1.5 1.5h9a1.5 1.5 0 0 0 1.5-1.5V7z"/><path d="M11.5 2.5V7H16"/></svg>2014 event program<span class="file-kind">PDF</span></a>
+                                </div>
+                            </div>
+                        </li>
+                    </ol>
+
+                    <div class="watch">
+                        <h3 class="news-subhead">Watch</h3>
+                        <div class="video-grid">
+                        <a class="video-card" href="https://www.youtube.com/watch?v=3qnVK5QHx5U" data-youtube="3qnVK5QHx5U" data-title="Caribbean Students&rsquo; Scholarship Fund Awards Banquet">
+                            <span class="video-thumb">
+                                <img src="https://i.ytimg.com/vi/3qnVK5QHx5U/hqdefault.jpg" alt="" loading="lazy">
+                                <span class="video-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+                            </span>
+                            <span class="video-year">2017</span>
+                            <span class="video-title">Caribbean Students&rsquo; Scholarship Fund Awards Banquet</span>
+                            <span class="video-desc">Video from the 2017 CSSF awards banquet.</span>
+                        </a>
+                        <a class="video-card" href="https://www.youtube.com/watch?v=Deca1WvmmgU" data-youtube="Deca1WvmmgU" data-title="Caribbean American Helping the Caribbean">
+                            <span class="video-thumb">
+                                <img src="https://i.ytimg.com/vi/Deca1WvmmgU/hqdefault.jpg" alt="" loading="lazy">
+                                <span class="video-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+                            </span>
+                            <span class="video-year">2017</span>
+                            <span class="video-title">Caribbean American Helping the Caribbean</span>
+                            <span class="video-desc">Many US-based organizations have devoted their energy to passionately advocating for the improvement of hungry, needy and politically under-represented members of our global family.</span>
+                        </a>
+                        </div>
+                    </div>
+
+                    <aside class="partner" aria-labelledby="partner-heading">
+                        <img src="./assets/img/WIAMMA.jpg" alt="WIAMMA" loading="lazy">
+                        <div>
+                            <p class="news-date">Partner</p>
+                            <h3 id="partner-heading">West Indian American Military Member Association (WIAMMA)</h3>
+                            <p>The purpose of WIAMMA is to promote awareness about the cultures and histories of West Indian people, and to educate the general public about contributions West Indian-Americans continue to make to the United States Military.</p>
+                        </div>
+                        <a class="btn btn-outline" href="http://www.wiamma.org/">Visit the WIAMMA website</a>
+                    </aside>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div>
+                        <div class="footer-brand">
+                            <img src="./assets/img/CSSF logo.jpg" alt="" width="44" height="44">
+                            Caribbean Students Scholarship Fund, Inc.
+                        </div>
+                        <p>A 501(c)(3) tax-exempt organization serving students of Caribbean heritage in Maryland, Virginia and the District of Columbia. CSSF, Inc. does not solicit online donations.</p>
+                    </div>
+                    <div>
+                        <h2>Contact</h2>
+                        <ul class="footer-links">
+                            <li><a href="mailto:cssfinc1@cssfinc.org">cssfinc1@cssfinc.org</a></li>
+                            <li><a href="tel:+13018798449">301-879-8449</a></li>
+                            <li><address>2125 Countryside Drive<br>Silver Spring, MD 20905</address></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2>Pages</h2>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="scholarships.html">Scholarships</a></li>
+                            <li><a href="applications.html">Applications</a></li>
+                            <li><a href="awardees.html">Recent Awardees</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; <span data-year>2026</span> Caribbean Students Scholarship Fund, Inc.</p>
+                    <p>Founded in 2004 by the Trinidad and Tobago Working Women&rsquo;s Committee</p>
+                </div>
             </div>
         </footer>
-        <script src = "./assets/js/website.js"></script>
-        <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
+
+        <script src="./assets/js/website.js"></script>
     </body>
 </html>

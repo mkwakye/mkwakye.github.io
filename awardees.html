@@ -1,284 +1,244 @@
 <!DOCTYPE html>
-<html lang = "en">
+<html lang="en">
     <head>
-        <meta charset = "UTF-8"/>
+        <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Awardees - CSSF, Inc</title>
+        <title>Awardees - CSSF, Inc.</title>
+        <meta name="description" content="Past recipients of CSSF scholarships.">
+        <meta name="theme-color" content="#C8102E">
+        <link rel="icon" href="./assets/img/CSSF logo.jpg">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet"> 
-        <link rel="stylesheet" href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css" rel="stylesheet">
-        <link rel="stylesheet" type ="text/css" href="./assets/css/styles.css"/>
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./assets/css/styles.css">
     </head>
     <body>
-        <div class = "banner">
-            <div class = "navbar">
-                <img src = "./assets/img/CSSF logo.jpg" class = "logo">
-                <ul>
-                    <li><a href = "index.html">Home</a></li>
-                    <li><a href = "about.html">About</a></li>
-                    <li><a href = "scholarships.html">Scholarships</a></li>
-                    <li><a href = "applications.html">Applications</a></li>
-                    <li><a class = "active" href = "#">Recent Awardees</a></li>
-                </ul>
-                <div id="menu-icon" onclick="toggleMobileMenu(this)">
-                    <div class="bar1"></div>
-                    <div class="bar2"></div>
-                    <div class="bar3"></div>
-                    <ul class="mobile-menu">
-                        <li><a href = "index.html">Home</a></li>
-                        <li><a href = "about.html">About</a></li>
-                        <li><a href = "scholarships.html">Scholarships</a></li>
-                        <li><a href = "applications.html">Applications</a></li>
-                        <li><a class = "active" href = "awardees.html">Recent Awardees</a></li>
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <header class="site-header" data-header>
+            <div class="container header-inner">
+                <a class="brand" href="index.html">
+                    <img src="./assets/img/CSSF logo.jpg" alt="" width="48" height="48">
+                    <span>
+                        <span class="brand-name">CSSF, Inc.</span>
+                        <span class="brand-sub">Caribbean Students Scholarship Fund</span>
+                    </span>
+                </a>
+                <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+                    <span class="nav-toggle-bars" aria-hidden="true"></span>
+                    <span class="sr-only">Open menu</span>
+                </button>
+                <nav class="site-nav" id="site-nav" aria-label="Main" data-nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="scholarships.html">Scholarships</a></li>
+                        <li><a href="applications.html">Applications</a></li>
+                        <li><a href="awardees.html" aria-current="page">Recent Awardees</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
                     </ul>
-                </div>
+                </nav>
             </div>
-        </div>
-        <div class = "title relative flex items-center justify-center">
-            AWARDEES
-        </div>
-        <div class = "content">
-            <h1 class = " font-bold text-red-600 relative flex items-center justify-center">Past Recipients (2025)</h1>
-            <div class = "flex flex-wrap relative flex justify-center gap-x-9 gap-y-9">
-                <div class="max-w-sm rounded overflow-hidden shadow-lg">
-                    <img class="w-full" src="./assets/img/awardees/2025/DeneaPascoe.JPG" alt="Denea Pascoe">
-                    <div class="px-6 py-4">
-                    <div class="font-bold  mb-2">Denea Pascoe</div>
-                    <p class="text-gray-700 ">
-                        My name is Denea Pascoe and I am a Sophomore at Howard University, 
-                        Washington, DC. My dream job is to become a corporate lawyer 
-                        Corporate law fascinates me because it encompasses the dynamic and 
-                        complex world of business. To reach my dream job goal, I am committed 
-                        to a path of continuous learning and professional development and have 
-                        pursued rigorous coursework in my undergraduate studies. Becoming a 
-                        corporate lawyer is not just a career aspiration but a lifelong mission to 
-                        make a positive impact and create a more just and inclusive society.
-                    </p>
-                    </div>
-                    <div class="px-6 pt-4 pb-2" style="text-align:center;">
-                    <span class="inline-block bg-gray-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Dream Job: Corporate Lawyer</span>
-                    <span class="inline-block bg-yellow-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Howard University</span>
+        </header>
+        <main id="main">
+
+            <section class="page-hero">
+                <div class="container">
+                    <h1>Recent awardees</h1>
+                    <p class="lede">Meet the students the Caribbean Students Scholarship Fund has supported.</p>
+                </div>
+                <div class="flag-band" aria-hidden="true"></div>
+            </section>
+
+            <section class="section" aria-labelledby="y2025">
+                <div class="container">
+                    <h2 class="year-heading" id="y2025">2025 recipients <span>5 students</span></h2>
+                    <div class="awardee-grid">
+                        <article class="awardee">
+                            <img src="./assets/img/awardees/2025/DeneaPascoe.JPG" alt="Denea Pascoe" loading="lazy" width="400" height="500">
+                            <h3>Denea Pascoe</h3>
+                            <p>My name is Denea Pascoe and I am a Sophomore at Howard University, Washington, DC. My dream job is to become a corporate lawyer. Corporate law fascinates me because it encompasses the dynamic and complex world of business. To reach my dream job goal, I am committed to a path of continuous learning and professional development and have pursued rigorous coursework in my undergraduate studies. Becoming a corporate lawyer is not just a career aspiration but a lifelong mission to make a positive impact and create a more just and inclusive society.</p>
+                            <ul class="tags">
+                                <li class="tag">Dream job: Corporate lawyer</li>
+                                <li class="tag tag-school">Howard University</li>
+                            </ul>
+                        </article>
+                        <article class="awardee">
+                            <img src="./assets/img/awardees/2025/NylaClarke.JPG" alt="Nyla Clarke" loading="lazy" width="400" height="500">
+                            <h3>Nyla Clarke</h3>
+                            <p>Nyla Clarke is a graduating senior with a passion for media, education, and community service. Throughout high school, she has been involved in student journalism, drama production, and service organizations such as the National Honor Society and her school&rsquo;s food bank. She currently works as an after-school kindergarten teacher at her local elementary school, where she supports and inspires young learners. Nyla also works as a French tutor and a dedicated babysitter, while balancing her academic goals. This fall, she will attend Towson University to study Human and Family Services, with the goal of becoming a family social worker and advocacy lawyer.</p>
+                            <ul class="tags">
+                                <li class="tag">Interest: Human and Family Services</li>
+                                <li class="tag tag-school">Towson University</li>
+                            </ul>
+                        </article>
+                        <article class="awardee">
+                            <img src="./assets/img/awardees/2025/NadirJames.JPG" alt="Nadir James" loading="lazy" width="400" height="500">
+                            <h3>Nadir James</h3>
+                            <p>&ldquo;I&rsquo;m Nadir James. I&rsquo;m currently 17 years old and will be graduating from Wheaton High School and Thomas Edison in May 2025. I was born and raised in Silver Spring, Maryland. I&rsquo;ve devoted over 300 community service hours with the Silver Spring Saints organization helping our youth build character, sportsmanship, and self-confidence. I recently earned my CompTIA Security+ certification while attending Thomas Edison. I will be pursuing my dreams of becoming a data analyst while attending UMBC studying computer science and cybersecurity this fall. I am extremely appreciative to everyone who has encouraged and guided me along the way.&rdquo;</p>
+                            <ul class="tags">
+                                <li class="tag tag-school">University of Maryland Baltimore County</li>
+                            </ul>
+                        </article>
+                        <article class="awardee">
+                            <img src="./assets/img/awardees/2025/KamilahBailey.JPG" alt="Kamilah Bailey" loading="lazy" width="400" height="500">
+                            <h3>Kamilah Bailey</h3>
+                            <p>As a first-generation Jamaican-Guyanese American, I&rsquo;ve long been driven to build a global fashion brand that amplifies the voices and creativity of people of color. Inspired by my upbringing, shaped by the tragic loss of my brother to gun violence, and motivated by a passion for advocacy, my goal is to merge fashion and social justice, creating futuristic designs that tell stories and spark change. From early entrepreneurial ventures to internships at Baltimore Fashion Week and Doll House Boutique, I&rsquo;ve embraced the arts as a vehicle for empowerment. Now, through my work with AMA Baltimore and my upcoming studies in International Business at George Washington University, I am building the tools to turn fashion into a force for global impact, inclusivity, and healing, one garment at a time.</p>
+                            <ul class="tags">
+                                <li class="tag">Jamaican-Guyanese American</li>
+                                <li class="tag tag-school">George Washington University</li>
+                            </ul>
+                        </article>
+                        <article class="awardee">
+                            <img src="./assets/img/awardees/2025/GiannaRobinson.JPG" alt="Gianna Robinson" loading="lazy" width="400" height="500">
+                            <h3>Gianna Robinson</h3>
+                            <p>My name is Gianna Robinson, a graduating senior at Howard University, School of Business Administration in Finance. I aspire to become a leader in real estate development, creating sustainable, affordable housing that restores dignity to underserved communities. Housing is not just about building, it is about creating spaces where people can thrive, raise families and build their futures. I want to integrate health and wellness initiatives into my developments because I understand that housing and health are deeply connected. My experiences in community service, HIV awareness, and financial literacy initiatives have shown me that the real estate industry has the power to transform lives when done with intention and care. Beyond my career, my heart remains tied to Trinidad and Tobago, my home. Ultimately, my life&rsquo;s work will be about building&hellip; building communities, building opportunities and building a legacy of impact and service.</p>
+                            <ul class="tags">
+                                <li class="tag">Study field: Business Administration in Finance</li>
+                                <li class="tag tag-school">Howard University</li>
+                            </ul>
+                        </article>
                     </div>
                 </div>
-                <div class="max-w-sm rounded overflow-hidden shadow-lg">
-                    <img class="w-full" src="./assets/img/awardees/2025/NylaClarke.JPG" alt="Nyla Clarke">
-                    <div class="px-6 py-4">
-                    <div class="font-bold  mb-2">Nyla Clarke</div>
-                    <p class="text-gray-700 ">
-                        Nyla Clarke is a graduating senior with a passion for media, education, 
-                        and community service. Throughout high school, she has been involved 
-                        in student journalism, drama production, and service organizations such 
-                        as the National Honor Society and her school’s food bank. She currently 
-                        works as an after-school kindergarten teacher at her local elementary 
-                        school, where she supports and inspires young learners. Nyla also 
-                        works as a French tutor and a dedicated babysitter, while balancing her 
-                        academic goals. This fall, she will attend Towson University to study 
-                        Human and Family Services, with the goal of becoming a family social 
-                        worker and advocacy lawyer.
-                    </p>
-                    </div>
-                    <div class="px-6 pt-4 pb-2" style="text-align:center;">
-                    <span class="inline-block bg-gray-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2" >Interest: Human and Family Services</span>
-                    <span class="inline-block bg-red-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Towson University</span>
-                    </div>
-                </div>
-                <div class="max-w-sm rounded overflow-hidden shadow-lg">
-                    <img class="w-full" src="./assets/img/awardees/2025/NadirJames.JPG" alt="Nadir James">
-                    <div class="px-6 py-4">
-                    <div class="font-bold  mb-2">Nadir James</div>
-                    <p class="text-gray-700 ">
-                        "I’m Nadir James. I’m currently 17 years old and will be graduating from 
-                        Wheaton high school and Thomas Edison in May 2025. I was born and 
-                        raised in Silver Spring, Maryland. I’ve devoted over 300 community 
-                        service hours with the Silver Spring Saints organization helping our 
-                        youth build character, sportsmanship, and self-confidence. I recently 
-                        earned my CompTIA Security+ certification while attending Thomas 
-                        Edison. I will be pursuing my dreams of becoming a data analyst while 
-                        attending UMBC studying computer science and cybersecurity this fall. I 
-                        am extremely appreciative to everyone who has encouraged and guided 
-                        me along the way.”
-                    </p>
-                    </div>
-                    <div class="px-6 pt-4 pb-2" style="text-align:center;">
-                    <span class="inline-block bg-green-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">University of Maryland Baltimore County</span>
-                    </div>
-                </div>
-                <div class="max-w-sm rounded overflow-hidden shadow-lg">
-                    <img class="w-full" src="./assets/img/awardees/2025/KamilahBailey.JPG" alt="Kamilah Bailey">
-                    <div class="px-6 py-4">
-                    <div class="font-bold  mb-2">Kamilah Bailey</div>
-                    <p class="text-gray-700 ">
-                        As a first-generation Jamaican-Guyanese American, I’ve long been driven 
-                        to build a global fashion brand that amplifies the voices and creativity of 
-                        people of color. Inspired by my upbringing, shaped by the tragic loss of 
-                        my brother to gun violence, and motivated by a passion for advocacy, 
-                        my goal is to merge fashion and social justice, creating futuristic designs 
-                        that tell stories and spark change. From early entrepreneurial ventures to 
-                        internships at Baltimore Fashion Week and Doll House Boutique, I’ve
-                         embraced the arts as a vehicle for empowerment. Now, through my work 
-                        with AMA Baltimore and my upcoming studies in International Business at 
-                        George Washington University, I am building the tools to turn fashion into 
-                        a force for global impact, inclusivity, and healing, one garment at a time.
-                    </p>
-                    </div>
-                    <div class="px-6 pt-4 pb-2" style="text-align:center;">
-                    <span class="inline-block bg-gray-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Jamaican-Guyanese American</span>
-                    <span class="inline-block bg-blue-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">George Washington University</span>
-                    </div>
-                </div>
-                <div class="max-w-sm rounded overflow-hidden shadow-lg">
-                    <img class="w-full" src="./assets/img/awardees/2025/GiannaRobinson.JPG" alt="Gianna Robinson">
-                    <div class="px-6 py-4">
-                    <div class="font-bold  mb-2">Gianna Robinson</div>
-                    <p class="text-gray-700 ">
-                        My name is Gianna Robinson, a graduating senior at Howard University, 
-                        school of Business Administration in Finance. I aspire to become a leader 
-                        in real estate development, creating sustainable, affordable housing 
-                        that restores dignity to underserved communities. Housing is not just 
-                        about building, it is about creating spaces where people can thrive, raise 
-                        families and build their futures. I want to integrate health and wellness 
-                        initiatives into my developments because I understand that housing and 
-                        health are deeply connected. My experiences in community service, HIV 
-                        awareness, and financial literacy initiatives have shown me that the real 
-                        estate industry has the power to transform lives when done with intention 
-                        and care. Beyond my career, my heart remains tied to Trinidad and 
-                        Tobago, my home. Ultimately, my life’s work will be about b
-                    </p>
-                    </div>
-                    <div class="px-6 pt-4 pb-2" style="text-align:center;">
-                    <span class="inline-block bg-gray-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Study Field: Business Administration in Finance</span>
-                    <span class="inline-block bg-pink-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Howard University</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class = "content">
-            <h1 class = " font-bold text-red-600 relative flex items-center justify-center">Past Recipients (2010)</h1>
-            <div class = "flex flex-wrap relative flex justify-center gap-x-9 gap-y-9">
-                <div class="max-w-sm rounded overflow-hidden shadow-lg">
-                    <img class="w-full" src="./assets/img/awardees/VladimirAlphonse.JPG" alt="Vladimir Alphonse">
-                    <div class="px-6 py-4">
-                    <div class="font-bold  mb-2">Vladimir Alphonse</div>
-                    <p class="text-gray-700 ">
-                        <span class = "text-red-600 font-bold">High School:</span> Spring Brook High School,  Silver Spring, MD (2010) <br> 
-                        <span class = "text-red-600 font-bold">College:</span> University Of Maryland <br>
-                        <span class = "text-red-600 font-bold">Major:</span> Business Administration
-                    </p>
-                    </div>
-                    <div class="px-6 pt-4 pb-2" style="text-align:center;">
-                    <span class="inline-block bg-gray-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Interest: Soccer</span>
-                    <span class="inline-block bg-yellow-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Caribbean Heritage: Haitian</span>
+            </section>
+
+            <section class="section section-sea" aria-labelledby="y2010">
+                <div class="container">
+                    <h2 class="year-heading" id="y2010">2010 recipients <span>7 students</span></h2>
+                    <div class="awardee-grid">
+                        <article class="awardee">
+                            <img src="./assets/img/awardees/VladimirAlphonse.JPG" alt="Vladimir Alphonse" loading="lazy" width="400" height="500">
+                            <h3>Vladimir Alphonse</h3>
+                            <dl class="facts">
+                                <dt>High school</dt><dd>Spring Brook High School, Silver Spring, MD (2010)</dd>
+                                <dt>College</dt><dd>University of Maryland</dd>
+                                <dt>Major</dt><dd>Business Administration</dd>
+                            </dl>
+                            <ul class="tags">
+                                <li class="tag">Interest: Soccer</li>
+                                <li class="tag tag-school">Caribbean heritage: Haitian</li>
+                            </ul>
+                        </article>
+                        <article class="awardee">
+                            <img src="./assets/img/awardees/JalisaCox.jpg" alt="Jalisa Cox" loading="lazy" width="400" height="500">
+                            <h3>Jalisa Cox</h3>
+                            <dl class="facts">
+                                <dt>High school</dt><dd>Takoma Academy, Takoma Park, MD (2009)</dd>
+                                <dt>College</dt><dd>Bryant University, Smithfield, RI (Freshman)</dd>
+                                <dt>Major</dt><dd>Business Management</dd>
+                            </dl>
+                            <ul class="tags">
+                                <li class="tag">Interest: Secretary for Student Union</li>
+                                <li class="tag tag-school">Caribbean heritage: Grenadian</li>
+                            </ul>
+                        </article>
+                        <article class="awardee">
+                            <img src="./assets/img/awardees/RochelleFraser.jpg" alt="Rochelle Fraser" loading="lazy" width="400" height="500">
+                            <h3>Rochelle Fraser</h3>
+                            <dl class="facts">
+                                <dt>High school</dt><dd>Cathedral High School, New York City, NY</dd>
+                                <dt>College</dt><dd>University of Maryland University College, MD (Junior)</dd>
+                                <dt>Major</dt><dd>Information Technology (Computer Networking &amp; Communications)</dd>
+                            </dl>
+                            <ul class="tags">
+                                <li class="tag tag-school">Caribbean heritage: Trinidad &amp; Tobago</li>
+                            </ul>
+                        </article>
+                        <article class="awardee">
+                            <img src="./assets/img/awardees/MarcelleMullins.jpg" alt="Marcelle Mullins" loading="lazy" width="400" height="500">
+                            <h3>Marcelle Mullins</h3>
+                            <dl class="facts">
+                                <dt>High school</dt><dd>St. John&rsquo;s College High School, Washington, DC</dd>
+                                <dt>College</dt><dd>University of Delaware, Delaware (Junior)</dd>
+                                <dt>Major</dt><dd>International Business and Marketing</dd>
+                                <dt>Minor</dt><dd>Japanese</dd>
+                            </dl>
+                            <ul class="tags">
+                                <li class="tag">Interest: Board member for UD Caribbean Students Alliance</li>
+                                <li class="tag tag-school">Caribbean heritage: Jamaican</li>
+                            </ul>
+                        </article>
+                        <article class="awardee">
+                            <img src="./assets/img/awardees/GraceElizabethOxley.jpg" alt="Grace Elizabeth Oxley" loading="lazy" width="400" height="500">
+                            <h3>Grace Elizabeth Oxley</h3>
+                            <dl class="facts">
+                                <dt>High school</dt><dd>James Hubert Blake High School, MD (2010)</dd>
+                                <dt>College</dt><dd>George Mason University</dd>
+                                <dt>Major</dt><dd>Undecided</dd>
+                            </dl>
+                            <ul class="tags">
+                                <li class="tag">Interest: Working with children of all ages, especially special education</li>
+                                <li class="tag tag-school">Caribbean heritage: Barbadian</li>
+                            </ul>
+                        </article>
+                        <article class="awardee">
+                            <img src="./assets/img/awardees/JadeParker-Warner.jpg" alt="Jade Parker-Warner" loading="lazy" width="400" height="500">
+                            <h3>Jade Parker-Warner</h3>
+                            <dl class="facts">
+                                <dt>High school</dt><dd>Queen Anne School, Upper Marlboro, MD (2010)</dd>
+                                <dt>College</dt><dd>Pennsylvania State University</dd>
+                                <dt>Major</dt><dd>Medicine</dd>
+                            </dl>
+                            <ul class="tags">
+                                <li class="tag">Interest: Aiding women and children in developing countries</li>
+                                <li class="tag tag-school">Caribbean heritage: Trinidad &amp; Tobago</li>
+                            </ul>
+                        </article>
+                        <article class="awardee">
+                            <img src="./assets/img/awardees/JamikahStLewis.jpg" alt="Jamikah St Lewis" loading="lazy" width="400" height="500">
+                            <h3>Jamikah St Lewis</h3>
+                            <dl class="facts">
+                                <dt>High school</dt><dd>Gaithersburg High School, Gaithersburg, MD (2010)</dd>
+                                <dt>College</dt><dd>Undecided</dd>
+                                <dt>Major</dt><dd>International Business</dd>
+                            </dl>
+                            <ul class="tags">
+                                <li class="tag">Interest: Giving back to her community</li>
+                                <li class="tag tag-school">Caribbean heritage: Trinidad &amp; Tobago</li>
+                            </ul>
+                        </article>
                     </div>
                 </div>
-                <div class="max-w-sm rounded overflow-hidden shadow-lg">
-                    <img class="w-full" src="./assets/img/awardees/JalisaCox.jpg" alt="Jalisa Cox">
-                    <div class="px-6 py-4">
-                    <div class="font-bold  mb-2">Jalisa Cox</div>
-                    <p class="text-gray-700 ">
-                        <span class = "text-red-600 font-bold">High School:</span>  Takoma Academy,  Takoma Park, MD(2009) <br>
-                        <span class = "text-red-600 font-bold">College:</span>  Bryant University,  Smithfield, RI (Freshman) <br>
-                        <span class = "text-red-600 font-bold">Major:</span>  Business Management
-                    </p>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div>
+                        <div class="footer-brand">
+                            <img src="./assets/img/CSSF logo.jpg" alt="" width="44" height="44">
+                            Caribbean Students Scholarship Fund, Inc.
+                        </div>
+                        <p>A 501(c)(3) tax-exempt organization serving students of Caribbean heritage in Maryland, Virginia and the District of Columbia. CSSF, Inc. does not solicit online donations.</p>
                     </div>
-                    <div class="px-6 pt-4 pb-2" style="text-align:center;">
-                    <span class="inline-block bg-gray-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Interest: Secretary for Student Union</span>
-                    <span class="inline-block bg-red-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Caribbean Heritage: Grenadian</span>
+                    <div>
+                        <h2>Contact</h2>
+                        <ul class="footer-links">
+                            <li><a href="mailto:cssfinc1@cssfinc.org">cssfinc1@cssfinc.org</a></li>
+                            <li><a href="tel:+13018798449">301-879-8449</a></li>
+                            <li><address>2125 Countryside Drive<br>Silver Spring, MD 20905</address></li>
+                        </ul>
                     </div>
-                </div>
-                <div class="max-w-sm rounded overflow-hidden shadow-lg">
-                    <img class="w-full" src="./assets/img/awardees/RochelleFraser.jpg" alt="Rochelle Fraser">
-                    <div class="px-6 py-4">
-                    <div class="font-bold  mb-2">Rochelle Fraser</div>
-                    <p class="text-gray-700 ">
-                        <span class = "text-red-600 font-bold">High School:</span>  Cathedral High School  New York City, NY <br>
-                        <span class = "text-red-600 font-bold">College:</span>  University Of Maryland  University College, MD (Junior) <br> 
-                        <span class = "text-red-600 font-bold">Major:</span>  Information Technology (Computer Networking & Communications)
-                    </p>
-                    </div>
-                    <div class="px-6 pt-4 pb-2" style="text-align:center;">
-                    <span class="inline-block bg-green-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Caribbean Heritage: Trinidad & Tobago</span>
-                    </div>
-                </div>
-                <div class="max-w-sm rounded overflow-hidden shadow-lg">
-                    <img class="w-full" src="./assets/img/awardees/MarcelleMullins.jpg" alt="Marcelle Mullins">
-                    <div class="px-6 py-4">
-                    <div class="font-bold  mb-2">Marcelle Mullins</div>
-                    <p class="text-gray-700 ">
-                        <span class = "text-red-600 font-bold">High School:</span>  St. John's College High School  Washington, DC <br>
-                        <span class = "text-red-600 font-bold">College:</span>  University of Delaware,  Delaware (Junior) <br>
-                        <span class = "text-red-600 font-bold">Major:</span>  International Business and  Marketing <br>
-                        <span class = "text-red-600 font-bold">Minor:</span> Japanese 
-                    </p>
-                    </div>
-                    <div class="px-6 pt-4 pb-2" style="text-align:center;">
-                    <span class="inline-block bg-gray-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Interest: Board member for UD Caribbean Students Alliance</span>
-                    <span class="inline-block bg-blue-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Caribbean Heritage: Jamaican</span>
+                    <div>
+                        <h2>Pages</h2>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="scholarships.html">Scholarships</a></li>
+                            <li><a href="applications.html">Applications</a></li>
+                            <li><a href="awardees.html">Recent Awardees</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                        </ul>
                     </div>
                 </div>
-                <div class="max-w-sm rounded overflow-hidden shadow-lg">
-                    <img class="w-full" src="./assets/img/awardees/GraceElizabethOxley.jpg" alt="Grace Elizabeth Oxley">
-                    <div class="px-6 py-4">
-                    <div class="font-bold  mb-2">Grace Elizabeth Oxley</div>
-                    <p class="text-gray-700 ">
-                        <span class = "text-red-600 font-bold">High School:</span>  James Hubert Blake High School, MD (2010) <br> 
-                        <span class = "text-red-600 font-bold">College:</span>  George Mason University <br>
-                        <span class = "text-red-600 font-bold">Major:</span>  Undecided 
-                    </p>
-                    </div>
-                    <div class="px-6 pt-4 pb-2" style="text-align:center;">
-                    <span class="inline-block bg-gray-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Interest: Working with children of all ages, especially special education</span>
-                    <span class="inline-block bg-pink-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Caribbean Heritage: Barbadian</span>
-                    </div>
+                <div class="footer-bottom">
+                    <p>&copy; <span data-year>2026</span> Caribbean Students Scholarship Fund, Inc.</p>
+                    <p>Founded in 2004 by the Trinidad and Tobago Working Women&rsquo;s Committee</p>
                 </div>
-                <div class="max-w-sm rounded overflow-hidden shadow-lg">
-                    <img class="w-full" src="./assets/img/awardees/JadeParker-Warner.jpg" alt="Jade  Parker-Warner">
-                    <div class="px-6 py-4">
-                    <div class="font-bold  mb-2">Jade  Parker-Warner</div>
-                    <p class="text-gray-700 ">
-                        <span class = "text-red-600 font-bold">High School:</span>  Queen Anne School,  Upper Marlboro, MD (2010) <br> 
-                        <span class = "text-red-600 font-bold">College:</span>  Pennsylvania State University <br>
-                        <span class = "text-red-600 font-bold">Major:</span>  Medicine
-                    </p>
-                    </div>
-                    <div class="px-6 pt-4 pb-2" style="text-align:center;">
-                    <span class="inline-block bg-gray-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Interest: Aiding women and children in developing countries</span>
-                    <span class="inline-block bg-green-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Caribbean Heritage: Trinidad & Tobago</span>
-                    </div>
-                </div>
-                <div class="max-w-sm rounded overflow-hidden shadow-lg">
-                    <img class="w-full" src="./assets/img/awardees/JamikahStLewis.jpg" alt="Jamikah  St Lewis">
-                    <div class="px-6 py-4">
-                    <div class="font-bold  mb-2">Jamikah  St Lewis</div>
-                    <p class="text-gray-700 ">
-                        <span class = "text-red-600 font-bold">High School:</span>  Gaithersburg High School, Gaithersburg, MD (2010) <br>     
-                        <span class = "text-red-600 font-bold">College:</span>  Undecided <br>
-                        <span class = "text-red-600 font-bold">Major:</span>  International Business
-                    </p>
-                    </div>
-                    <div class="px-6 pt-4 pb-2" style="text-align:center;">
-                    <span class="inline-block bg-gray-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Interest: Giving back to her community</span>
-                    <span class="inline-block bg-yellow-200 rounded-full px-3 py-1  font-semibold text-gray-700 mr-2 mb-2">Caribbean Heritage: Trinidad & Tobago</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <footer id="footer">
-            <div class="inner">
-                <p class="copyright" style="text-align:center;text-align:center">
-                    <a href="./index.html"><span style="text-decoration:underline">Home</span></a>
-                    <span style="language:en-US"> | </span>
-                    <a href="./about.html"><span style="text-decoration:underline">About CSSF, Inc</span></a>
-                    <span style="language:en-US"> | </span>
-                    <a href="./scholarships.html"><span style="text-decoration:underline">Scholarships</span></a>
-                    <span style="language:en-US"> | </span>
-                    <a href="./applications.html"><span style="text-decoration:underline">Applications</span></a>
-                    <span style="language:en-US"> | </span>
-                    <a href="./awardees.html"><span style="text-decoration:underline">Awardees</span></a>
-                </p>
-                <p class="copyright">© 2022 Caribbean Students Scholarship Fund, Inc.</p>
             </div>
         </footer>
-        <script src = "./assets/js/website.js"></script>
+
+        <script src="./assets/js/website.js"></script>
     </body>
 </html>

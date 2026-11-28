@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Gallery - CSSF, Inc.</title>
+        <meta name="description" content="Photos from CSSF awards banquets and community events.">
+        <meta name="theme-color" content="#C8102E">
+        <link rel="icon" href="./assets/img/CSSF logo.jpg">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./assets/css/styles.css">
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <header class="site-header" data-header>
+            <div class="container header-inner">
+                <a class="brand" href="index.html">
+                    <img src="./assets/img/CSSF logo.jpg" alt="" width="48" height="48">
+                    <span>
+                        <span class="brand-name">CSSF, Inc.</span>
+                        <span class="brand-sub">Caribbean Students Scholarship Fund</span>
+                    </span>
+                </a>
+                <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+                    <span class="nav-toggle-bars" aria-hidden="true"></span>
+                    <span class="sr-only">Open menu</span>
+                </button>
+                <nav class="site-nav" id="site-nav" aria-label="Main" data-nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="scholarships.html">Scholarships</a></li>
+                        <li><a href="applications.html">Applications</a></li>
+                        <li><a href="awardees.html">Recent Awardees</a></li>
+                        <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main id="main">
+
+            <section class="page-hero">
+                <div class="container">
+                    <h1>Photo gallery</h1>
+                    <p class="lede">Moments from CSSF awards banquets and community events.</p>
+                </div>
+                <div class="flag-band" aria-hidden="true"></div>
+            </section>
+
+            <section class="section">
+                <div class="container">
+                    <!-- To add a photo, copy a line below and change the image path in both places. -->
+                    <div class="gallery" data-gallery>
+                        <a class="gallery-item" href="./assets/img/2023 AWARD BANQUET FLYER.jpg" data-caption="Flyer for the 2023 CSSF Awards Banquet"><img src="./assets/img/2023 AWARD BANQUET FLYER.jpg" alt="Flyer for the 2023 CSSF Awards Banquet"></a>
+                        <a class="gallery-item" href="./assets/img/IMG-2948.jpg" data-caption="CSSF event photo"><img src="./assets/img/IMG-2948.jpg" alt="CSSF event photo"></a>
+                        <a class="gallery-item" href="./assets/img/IMG-2932.jpg" data-caption="CSSF event photo"><img src="./assets/img/IMG-2932.jpg" alt="CSSF event photo"></a>
+                        <a class="gallery-item" href="./assets/img/IMG-2953.jpg" data-caption="CSSF event photo"><img src="./assets/img/IMG-2953.jpg" alt="CSSF event photo" loading="lazy"></a>
+                        <a class="gallery-item" href="./assets/img/IMG-2952.jpg" data-caption="CSSF event photo"><img src="./assets/img/IMG-2952.jpg" alt="CSSF event photo" loading="lazy"></a>
+                        <a class="gallery-item" href="./assets/img/IMG-2945.jpg" data-caption="CSSF event photo"><img src="./assets/img/IMG-2945.jpg" alt="CSSF event photo" loading="lazy"></a>
+                        <a class="gallery-item" href="./assets/img/IMG-2934.jpg" data-caption="CSSF event photo"><img src="./assets/img/IMG-2934.jpg" alt="CSSF event photo" loading="lazy"></a>
+                    </div>
+                    <p class="gallery-help">Select a photo to view it full size. Use the arrow keys or swipe to move between photos.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div>
+                        <div class="footer-brand">
+                            <img src="./assets/img/CSSF logo.jpg" alt="" width="44" height="44">
+                            Caribbean Students Scholarship Fund, Inc.
+                        </div>
+                        <p>A 501(c)(3) tax-exempt organization serving students of Caribbean heritage in Maryland, Virginia and the District of Columbia. CSSF, Inc. does not solicit online donations.</p>
+                    </div>
+                    <div>
+                        <h2>Contact</h2>
+                        <ul class="footer-links">
+                            <li><a href="mailto:cssfinc1@cssfinc.org">cssfinc1@cssfinc.org</a></li>
+                            <li><a href="tel:+13018798449">301-879-8449</a></li>
+                            <li><address>2125 Countryside Drive<br>Silver Spring, MD 20905</address></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2>Pages</h2>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="scholarships.html">Scholarships</a></li>
+                            <li><a href="applications.html">Applications</a></li>
+                            <li><a href="awardees.html">Recent Awardees</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; <span data-year>2026</span> Caribbean Students Scholarship Fund, Inc.</p>
+                    <p>Founded in 2004 by the Trinidad and Tobago Working Women&rsquo;s Committee</p>
+                </div>
+            </div>
+        </footer>
+
+        <dialog class="lightbox" aria-label="Photo viewer" data-lightbox>
+            <div class="lightbox-top">
+                <p class="lightbox-count" data-lightbox-count aria-live="polite"></p>
+                <button class="lightbox-btn" type="button" aria-label="Close photo viewer" data-lightbox-close>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                </button>
+            </div>
+            <div class="lightbox-stage">
+                <button class="lightbox-btn lightbox-prev" type="button" aria-label="Previous photo" data-lightbox-prev>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+                </button>
+                <img class="lightbox-img" alt="" data-lightbox-img>
+                <button class="lightbox-btn lightbox-next" type="button" aria-label="Next photo" data-lightbox-next>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+                </button>
+            </div>
+            <p class="lightbox-caption" data-lightbox-caption></p>
+        </dialog>
+        <script src="./assets/js/website.js"></script>
+    </body>
+</html>

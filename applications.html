@@ -1,115 +1,156 @@
 <!DOCTYPE html>
-<html lang = "en">
+<html lang="en">
     <head>
-        <meta charset = "UTF-8"/>
+        <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Applications - CSSF, Inc</title>
+        <title>Applications - CSSF, Inc.</title>
+        <meta name="description" content="Eligibility requirements and how to apply for a CSSF scholarship.">
+        <meta name="theme-color" content="#C8102E">
+        <link rel="icon" href="./assets/img/CSSF logo.jpg">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet"> 
-        <link rel="stylesheet" href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css" rel="stylesheet">
-        <link rel="stylesheet" type ="text/css" href="./assets/css/styles.css"/>
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./assets/css/styles.css">
     </head>
     <body>
-        <div class = "banner">
-            <div class = "navbar">
-                <img src = "./assets/img/CSSF logo.jpg" class = "logo">
-                <ul>
-                    <li><a href = "index.html">Home</a></li>
-                    <li><a href = "about.html">About</a></li>
-                    <li><a href = "scholarships.html">Scholarships</a></li>
-                    <li><a class = "active" href = "#">Applications</a></li>
-                    <li><a href = "awardees.html">Recent Awardees</a></li>
-                </ul>
-                <div id="menu-icon" onclick="toggleMobileMenu(this)">
-                    <div class="bar1"></div>
-                    <div class="bar2"></div>
-                    <div class="bar3"></div>
-                    <ul class="mobile-menu">
-                        <li><a href = "index.html">Home</a></li>
-                        <li><a href = "about.html">About</a></li>
-                        <li><a href = "scholarships.html">Scholarships</a></li>
-                        <li><a class = "active" href = "applications.html">Applications</a></li>
-                        <li><a href = "awardees.html">Recent Awardees</a></li>
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <header class="site-header" data-header>
+            <div class="container header-inner">
+                <a class="brand" href="index.html">
+                    <img src="./assets/img/CSSF logo.jpg" alt="" width="48" height="48">
+                    <span>
+                        <span class="brand-name">CSSF, Inc.</span>
+                        <span class="brand-sub">Caribbean Students Scholarship Fund</span>
+                    </span>
+                </a>
+                <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+                    <span class="nav-toggle-bars" aria-hidden="true"></span>
+                    <span class="sr-only">Open menu</span>
+                </button>
+                <nav class="site-nav" id="site-nav" aria-label="Main" data-nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="scholarships.html">Scholarships</a></li>
+                        <li><a href="applications.html" aria-current="page">Applications</a></li>
+                        <li><a href="awardees.html">Recent Awardees</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
                     </ul>
-                </div>
+                </nav>
             </div>
-        </div>
-        <div class = "title relative flex items-center justify-center">
-            APPLICATIONS
-        </div>
-        <div class = "content">
-            <details class="scholarshipinfo">
-                <summary>WHO MAY APPLY</summary>
-                <div>
-                    <p>
-                        <ul>
+        </header>
+        <main id="main">
+
+            <section class="page-hero">
+                <div class="container">
+                    <h1>Applications</h1>
+                    <p class="lede">Who can apply, what you need, and how to send your application.</p>
+                </div>
+                <div class="flag-band" aria-hidden="true"></div>
+            </section>
+
+            <section class="section">
+                <div class="container split-even split">
+                    <div>
+                        <h2>Who may apply</h2>
+                        <ul class="check-list">
                             <li>Be a current high school senior or high school graduate possessing a General Equivalency Diploma (GED)</li>
-                            <li>Planning to enroll in a vocational institution as a full time student or in an accredited two or four year college for the following academic year</li>
-                          </ul> 
-                    </p>
+                            <li>Planning to enroll in a vocational institution as a full-time student or in an accredited two- or four-year college for the following academic year</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2>Eligibility requirements</h2>
+                        <ul class="check-list">
+                            <li>Be of Caribbean heritage</li>
+                            <li>US Citizen or Legal Permanent Resident</li>
+                            <li>Reside in the <span class="highlight">Washington Metropolitan area</span> (Maryland, Virginia and the District of Columbia)</li>
+                            <li>Possess <span class="highlight">at least a 2.5 cumulative grade point average</span> on a 4.0 scale</li>
+                            <li>Demonstrate financial need</li>
+                            <li>Not a previous recipient</li>
+                        </ul>
+                    </div>
                 </div>
-            </details>
-            <details class="scholarshipinfo">
-                <summary>HOW TO APPLY</summary>
-                <div>
-                    <ol type = "1">
-                        <li>Write Essay</li>
-                        <li>Submit Transcript</li>
-                        <li>Complete and mail application to address below:</li>
-                      </ol>
+            </section>
+
+            <section class="section section-sea">
+                <div class="container split">
+                    <div>
+                        <h2>How to apply</h2>
+                        <ol class="steps">
+                            <li><div><h3>Write your essay</h3></div></li>
+                            <li><div><h3>Submit your transcript</h3></div></li>
+                            <li>
+                                <div>
+                                    <h3>Complete and mail your application</h3>
+                                    <p>Send your application, essay and transcript to:</p>
+                                    <address class="address">
+                                        <strong>Caribbean Students Scholarship Fund, Inc.</strong><br>
+                                        2125 Countryside Drive<br>
+                                        Silver Spring, MD 20905<br>
+                                        Attn: Scholarship Application
+                                    </address>
+                                </div>
+                            </li>
+                        </ol>
+                        <div class="download-row">
+                            <a class="btn btn-ink" href="./assets/files/CSSF 2025  Scholarship Application.pdf" data-title="2025 Scholarship Application (PDF)">
+                                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.5H5.5a1.5 1.5 0 0 0-1.5 1.5v12a1.5 1.5 0 0 0 1.5 1.5h9a1.5 1.5 0 0 0 1.5-1.5V7z"/><path d="M11.5 2.5V7H16"/></svg>
+                                View application (PDF)
+                            </a>
+                            <a class="btn btn-outline" href="./assets/files/CSSF 2025  Scholarship Application.docx" data-title="2025 Scholarship Application (Word)">
+                                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.5H5.5a1.5 1.5 0 0 0-1.5 1.5v12a1.5 1.5 0 0 0 1.5 1.5h9a1.5 1.5 0 0 0 1.5-1.5V7z"/><path d="M11.5 2.5V7H16"/></svg>
+                                View application (Word)
+                            </a>
+                        </div>
+                    </div>
+                    <div class="panel">
+                        <h2>After you apply</h2>
+                        <p>Scholarship recipients will be selected by the Caribbean Students Scholarship Fund, Inc. Advisory Board based on the above criteria. Candidates must avail themselves to a face-to-face interview with the Board.</p>
+                        <p>All applicants will be notified in writing <span class="highlight">approximately four (4) weeks after the submission deadline</span>.</p>
+                        <p>Awardees are required to attend the Awards Banquet and must avail themselves to support activities that benefit the Scholarship Fund.</p>
+                    </div>
                 </div>
-                <div class = "font-bold">
-                    Caribbean Students Scholarship Fund, Inc. <br>
-                    2125 Countryside Drive <br>
-                    Silver Spring, MD 20905 <br>
-                    Attn: Scholarship Application <br>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div>
+                        <div class="footer-brand">
+                            <img src="./assets/img/CSSF logo.jpg" alt="" width="44" height="44">
+                            Caribbean Students Scholarship Fund, Inc.
+                        </div>
+                        <p>A 501(c)(3) tax-exempt organization serving students of Caribbean heritage in Maryland, Virginia and the District of Columbia. CSSF, Inc. does not solicit online donations.</p>
+                    </div>
+                    <div>
+                        <h2>Contact</h2>
+                        <ul class="footer-links">
+                            <li><a href="mailto:cssfinc1@cssfinc.org">cssfinc1@cssfinc.org</a></li>
+                            <li><a href="tel:+13018798449">301-879-8449</a></li>
+                            <li><address>2125 Countryside Drive<br>Silver Spring, MD 20905</address></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2>Pages</h2>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="scholarships.html">Scholarships</a></li>
+                            <li><a href="applications.html">Applications</a></li>
+                            <li><a href="awardees.html">Recent Awardees</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                        </ul>
+                    </div>
                 </div>
-            </details>
-            <div class = "header">
-                <h1 class = " font-bold text-red-600 relative flex items-center justify-center">ELIGIBILITY REQUIREMENTS</h1>
-                <ul class = "italic">
-                    <li>Be of Caribbean heritage.</li>
-                    <li>US Citizen or Legal Permanent Resident</li>
-                    <li>Reside in the <span class = "font-bold text-red-600">Washington Metropolitan area</span> (Maryland, Virginia and the District of Columbia).</li>
-                    <li>Posses <span class = "font-bold text-red-600">at least a 2.5 cumulative grade point average</span> on a 4.0 scale.</li>
-                    <li>Demonstrate financial need.</li>
-                    <li>Not a previous recipient. </li>
-                </ul>
-            </div>
-        </div>
-        <div class = "header">
-            <p>Scholarship recipients will be selected by the Caribbean Students Scholarship Fund, Inc., 
-               Advisory Board based on the above criteria. Candidates must avail themselves to a face-to-face 
-               interview with the Board.</p>
-            <br>
-            <p>All applicants will be notified in writing 
-               <span class = "italic text-blue-600">approximately four (4) weeks after the submission deadline</span>.</p>
-            <br>
-            <p>Awardees are required to attend the Awards Banquet and must avail themselves to support activities 
-               that benefit the Scholarship Fund.</p>
-            <br>
-            <p>
-                <span class = "underline"><a href = "./assets/files/CSSF 2026  Scholarship Application.pdf">Download Application (2026)</a></span> 
-                or <span class = "underline"><a href = "https://docs.google.com/forms/d/e/1FAIpQLSeQgu3Kuf_IJA9AtUvpDMcqxwd30BmvxPpQhhXb9XYL2Q3wJA/viewform">Apply Online Today</a></span>
-            </p>
-        </div>
-        <footer id="footer">
-            <div class="inner">
-                <p class="copyright" style="text-align:center;text-align:center">
-                    <a href="./index.html"><span style="text-decoration:underline">Home</span></a>
-                    <span style="language:en-US"> | </span>
-                    <a href="./about.html"><span style="text-decoration:underline">About CSSF, Inc</span></a>
-                    <span style="language:en-US"> | </span>
-                    <a href="./scholarships.html"><span style="text-decoration:underline">Scholarships</span></a>
-                    <span style="language:en-US"> | </span>
-                    <a href="./applications.html"><span style="text-decoration:underline">Applications</span></a>
-                    <span style="language:en-US"> | </span>
-                    <a href="./awardees.html"><span style="text-decoration:underline">Awardees</span></a>
-                </p>
-                <p class="copyright">© 2022 Caribbean Students Scholarship Fund, Inc.</p>
+                <div class="footer-bottom">
+                    <p>&copy; <span data-year>2026</span> Caribbean Students Scholarship Fund, Inc.</p>
+                    <p>Founded in 2004 by the Trinidad and Tobago Working Women&rsquo;s Committee</p>
+                </div>
             </div>
         </footer>
-        <script src = "./assets/js/website.js"></script>
+
+        <script src="./assets/js/website.js"></script>
     </body>
 </html>
