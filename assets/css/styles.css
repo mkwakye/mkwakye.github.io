@@ -549,6 +549,14 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .steps h3 { margin: 0.45rem 0 0.25rem; font-size: 1.125rem; }
 
+.notice {
+    margin: 0.75rem 0 0.5rem; padding: 1rem 1.25rem;
+    background: var(--white); border: 1px solid var(--sea-line); border-left: 4px solid var(--crimson); border-radius: 10px;
+    font-size: 0.9688rem; line-height: 1.6;
+}
+.notice p { max-width: 62ch; }
+.notice-sign { margin-top: 0.75rem; font-weight: 700; font-size: 0.875rem; color: var(--ink-soft); }
+
 .address {
     margin-top: 0.75rem; padding: 1rem 1.25rem;
     font-style: normal; line-height: 1.55;
