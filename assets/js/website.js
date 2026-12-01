@@ -71,16 +71,34 @@
         var timer = null;
         var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+        // A few photos get dots; a long carousel gets a "3 / 54" counter instead
         var dotsWrap = root.querySelector("[data-carousel-dots]");
-        var dots = slides.map(function (_, i) {
-            var dot = document.createElement("button");
-            dot.type = "button";
-            dot.className = "carousel-dot";
-            dot.setAttribute("aria-label", "Show photo " + (i + 1));
-            dot.addEventListener("click", function () { go(i); restart(); });
-            dotsWrap.appendChild(dot);
-            return dot;
-        });
+        var counter = null;
+        var dots = [];
+        if (n > 12) {
+            dotsWrap.classList.add("is-count");
+            counter = document.createElement("span");
+            dotsWrap.appendChild(counter);
+        } else {
+            dots = slides.map(function (_, i) {
+                var dot = document.createElement("button");
+                dot.type = "button";
+                dot.className = "carousel-dot";
+                dot.setAttribute("aria-label", "Show photo " + (i + 1));
+                dot.addEventListener("click", function () { go(i); restart(); });
+                dotsWrap.appendChild(dot);
+                return dot;
+            });
+        }
+
+        // Photos after the first two load just before they are shown
+        function load(i) {
+            var slide = slides[(i + n) % n];
+            slide.querySelectorAll("img[data-src]").forEach(function (img) {
+                img.src = img.getAttribute("data-src");
+                img.removeAttribute("data-src");
+            });
+        }
 
         function setPosition(i, animate) {
             track.style.transition = animate ? "" : "none";
@@ -92,11 +110,15 @@
             var current = index % n;
             dots.forEach(function (d, i) { d.setAttribute("aria-current", i === current ? "true" : "false"); });
             slides.forEach(function (s, i) { s.setAttribute("aria-hidden", i === current ? "false" : "true"); });
+            if (counter) counter.textContent = (current + 1) + " / " + n;
+            load(current + 1);
+            load(current - 1);
         }
 
         function go(i) {
             if (index === n) { index = 0; setPosition(0, false); }  // leaving the copy
             if (i < 0) { setPosition(n, false); i = n - 1; }        // looping backwards
+            load(i);
             index = Math.min(i, n);
             setPosition(index, !reduceMotion);
             if (reduceMotion && index === n) { index = 0; setPosition(0, false); }
