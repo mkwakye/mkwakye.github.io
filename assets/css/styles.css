@@ -168,6 +168,19 @@ a:hover { text-decoration-thickness: 2px; }
 
 .lede { max-width: 46ch; font-size: clamp(1.0625rem, 1.6vw, 1.25rem); color: rgba(255, 255, 255, .92); }
 
+.deadline {
+    display: inline-flex; align-items: center; gap: 0.9rem;
+    margin: 1.75rem 0 0; padding: 0.85rem 1.4rem 0.85rem 1rem;
+    border-radius: 14px; background: var(--white); color: var(--ink);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .18);
+}
+.deadline svg {
+    flex: none; width: 44px; height: 44px; padding: 10px;
+    border-radius: 10px; background: var(--gold); color: var(--ink);
+}
+.deadline-label { display: block; font-size: 0.875rem; font-weight: 600; color: var(--ink-soft); }
+.deadline strong { display: block; font-family: var(--font-display); font-size: clamp(1.25rem, 2.4vw, 1.625rem); line-height: 1.2; }
+
 .flag-band {
     position: absolute; z-index: -1;
     top: -40%; right: 12%;
