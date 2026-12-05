@@ -576,6 +576,16 @@ a:hover { text-decoration-thickness: 2px; }
 .notice p { max-width: 62ch; }
 .notice-sign { margin-top: 0.75rem; font-weight: 700; font-size: 0.875rem; color: var(--ink-soft); }
 
+.submit-options { display: grid; gap: 0.6rem; margin: 1rem 0 1.25rem; }
+.submit-options > div {
+    display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 1rem; align-items: baseline;
+    padding: 0.85rem 1.1rem; border-radius: 10px; background: var(--white); border: 1px solid var(--sea-line);
+}
+.submit-options dt { font-family: var(--font-display); font-weight: 700; color: var(--crimson); }
+.submit-options dd { margin: 0; overflow-wrap: anywhere; }
+.submit-note { margin-top: 1rem; font-size: 0.9688rem; }
+@media (max-width: 479px) { .submit-options > div { grid-template-columns: 1fr; gap: 0.15rem; } }
+
 .address {
     margin-top: 0.75rem; padding: 1rem 1.25rem;
     font-style: normal; line-height: 1.55;
